@@ -1,0 +1,29 @@
+{
+  "name": "agon",
+  "version": "0.1.0",
+  "description": "The empirical code contest. Race candidate code strategies against each other on the same task and let real acceptance tests decide the winner.",
+  "main": "registry.py",
+  "scripts": {
+    "dev": "bun --hot run registry.py",
+    "test": "bun test",
+    "typecheck": "tsgo --noEmit -p tsconfig.json",
+    "lint": "biome check --write .",
+    "fmt": "biome format --write ."
+  },
+  "bin": {
+    "agon": "bin/run.ts"
+  },
+  "dependencies": {
+    "@types/bun": "latest",
+    "typescript": "latest"
+  },
+  "devDependencies": {
+    "bun-types": "npm:@types/bun@latest",
+    "@biomejs/biome": "1.9.4"
+  },
+  "type": "module",
+  "trustedDependencies": [
+    "@biomejs/biome"
+  ],
+  "private": true
+}
