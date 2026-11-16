@@ -4,8 +4,8 @@
 
 <div align="right">
 
-[![license: MIT](https://img.shields.io/badge/license-MIT%20%2B%20upstream-blue?style=for-the-badge)](https://github.com/toxicwind/estate-scripts-projects#license)
-[![estate-scripts-projects](https://img.shields.io/badge/estate-scripts--projects-main-6e56cf?style=for-the-badge)](https://github.com/toxicwind/estate-scripts-projects)
+[![license: MIT](https://img.shields.io/badge/license-MIT%20%2B%20upstream-blue?style=for-the-badge)](https://github.com/toxicwind/Pens-scripts-projects#license)
+[![Pens-scripts-projects](https://img.shields.io/badge/Pens-scripts--projects-main-6e56cf?style=for-the-badge)](https://github.com/toxicwind/Pens-scripts-projects)
 
 </div>
 
@@ -78,4 +78,4 @@ tasks/
 
 ## License & security
 
-MIT where marked — [LICENSE](https://github.com/toxicwind/estate-scripts-projects#license). The hidden-tests convention is a trust boundary: a strategy that reads `tests/` isn't clever, it's cheating — the E2E spot-check greps for test-unique strings in winner outputs. Keep reference solutions out of the tree (they are: t1-e2e local only).
+MIT where marked — [LICENSE](https://github.com/toxicwind/Pens-scripts-projects#license). The hidden-tests convention is a trust boundary: a strategy that reads `tests/` isn't clever, it's cheating — the E2E spot-check greps for test-unique strings in winner outputs. Keep reference solutions out of the tree (they are: t1-e2e local only).
