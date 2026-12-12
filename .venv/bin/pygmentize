@@ -1,4 +1,4 @@
-#!/home/toxic/estate/killer-features/code-racer/.venv/bin/python
+#!/home/toxic/pens/killer-features/code-racer/.venv/bin/python
 # -*- coding: utf-8 -*-
 import sys
 from pygments.cmdline import main
